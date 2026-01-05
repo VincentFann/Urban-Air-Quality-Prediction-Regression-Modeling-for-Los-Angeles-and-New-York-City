@@ -27,4 +27,3 @@ Python, pandas, numpy, matplotlib, seaborn
 ## Project Report
 A full written report with detailed methodology, analysis, and visualizations is available here:
 
-📄 [Capstone Report – PDF](chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/file:///Users/vincentfanning/Downloads/Urban%20Air%20Quality%20Prediction.pdf)
