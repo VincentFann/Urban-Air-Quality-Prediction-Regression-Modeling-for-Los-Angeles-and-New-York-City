@@ -23,3 +23,8 @@ time-series formatting.
 
 ## Tools Used
 Python, pandas, numpy, matplotlib, seaborn
+
+## Project Report
+A full written report with detailed methodology, analysis, and visualizations is available here:
+
+📄 [Capstone Report – PDF](
