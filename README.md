@@ -24,6 +24,8 @@ time-series formatting.
 ## Tools Used
 Python, pandas, numpy, matplotlib, seaborn
 
-## Project Report
-A full written report with detailed methodology, analysis, and visualizations is available here:
+## Repository Structure
+- `data/`: Raw air quality datasets used in the analysis
+- `notebooks/`: Python notebooks containing data cleaning and analysis
+- `report/`: Full capstone report (PDF)
 
